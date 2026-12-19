@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta
+    name="description"
+    content="Learn about the International Glass Plates Group's census of astronomical photographic plate archives."
+  >
+  <title>Census of Astronomical Plate Archives | IGPG</title>
+
+  <style>
+    :root {
+      --ink: #17243a;
+      --muted: #52627a;
+      --paper: #f7f8fb;
+      --white: #ffffff;
+      --accent: #315b8a;
+      --border: #e1e6ee;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      line-height: 1.6;
+      color: var(--ink);
+      background: var(--paper);
+    }
+
+    a {
+      color: var(--accent);
+    }
+
+    .container {
+      width: min(100% - 2rem, 900px);
+      margin: 0 auto;
+    }
+
+    header {
+      padding: 1rem 0;
+      color: var(--white);
+      background: var(--ink);
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      color: var(--white);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    nav a {
+      color: #e0e9f5;
+      text-decoration: none;
+    }
+
+    nav a:hover,
+    nav a:focus {
+      text-decoration: underline;
+    }
+
+    .hero {
+      padding: 3.5rem 0;
+      color: var(--white);
+      background: linear-gradient(135deg, #17243a, #315b8a);
+    }
+
+    .hero h1 {
+      margin: 0 0 0.75rem;
+      font-size: clamp(2rem, 5vw, 3.25rem);
+      line-height: 1.15;
+    }
+
+    .hero p {
+      max-width: 700px;
+      margin: 0;
+      color: #e0e9f5;
+      font-size: 1.1rem;
+    }
+
+    main section {
+      padding: 2.5rem 0;
+    }
+
+    h2 {
+      margin-top: 0;
+    }
+
+    .panel {
+      padding: 1.5rem;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    .rounds {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+    }
+
+    .round {
+      padding: 1.25rem;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    .round h3 {
+      margin-top: 0;
+    }
+
+    .status {
+      display: inline-block;
+      margin-bottom: 0.75rem;
+      padding: 0.2rem 0.65rem;
+      color: #214b36;
+      background: #e6f3eb;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .muted {
+      color: var(--muted);
+    }
+
+    footer {
+      padding: 1.5rem 0;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html">International Glass Plates Group</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Census of Astronomical Plate Archives</h1>
+      <p>
+        We are working to identify institutions that hold astronomical
+        photographic plates, learn who can be contacted about those collections,
+        and build a foundation for more detailed information about archives.
+      </p>
+    </div>
+  </section>
+
+  <main>
+    <section>
+      <div class="container">
+        <h2>About the census</h2>
+        <div class="panel">
+          <p>
+            The International Glass Plates Group (IGPG), in conjunction
+            with the International Astronomical Union (IAU) Commission B2 
+            <a href="https://www.iau.org/WG313/WG313/Home.aspx" target="_blank">Working Group on the Preservation and Digitization of Photographic Plates
+            (WG-PDPP)</a> and the American Astronomical Society (AAS) <a href="https://aas.org/comms/working-group-preservation-astronomical-heritage-wgpah" target="_blank">Working Group on
+			  the Preservation of Astronomical Heritage (WGPAH)</a>, is compiling a
+            census of existing astronomical plates.
+          </p>
+          <p>
+            The census will consist of two rounds of questions. The first, broader survey is underway. In it, we
+            ask whether an institution has an astronomical plate collection
+            and, if so, who is currently the best contact for information about
+            it. We anticipate circulating the second round in 2027 to ask more
+            detailed questions about the contents and condition of individual
+            archives. We will only contact those institutions that report having
+            a current collection.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>Two rounds of questions</h2>
+        <div class="rounds">
+          <article class="round">
+            <span class="status">In progress</span>
+            <h3>Round 1: Identify collections and contacts</h3>
+            <p class="muted">
+              This initial round seeks to determine which institutions have
+              astronomical photographic plate collections and which do not.
+              For institutions with collections, it also asks for the name and
+              contact details of the person best placed to answer questions
+              about the archive.
+            </p>
+            <p>
+              <a href="https://harvard.az1.qualtrics.com/jfe/form/SV_1M2Ce11jPGvAcn4" target="_blank">
+                Complete the first-round questionnaire
+              </a>
+            </p>
+          </article>
+
+          <article class="round">
+            <h3>Round 2: Describe current archives</h3>
+            <p class="muted">
+              Anticipated in 2027, the second round will gather more detailed
+              information about the contents and condition of individual
+              archives. This questionnaire will be sent only to institutions
+              that have reported a current collection.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>What counts as an astronomical photographic plate?</h2>
+        <div class="panel">
+          <p>
+            For this census, astronomical photographic plates are analogue
+            photographic records created to capture scientific astronomical
+            data. They are primarily glass plate negatives, but may also
+            include film negatives. They were made using telescopes,
+            specialized cameras, spectrographs, or other scientific instruments
+            for astronomical observation or research.
+          </p>
+          <p>
+            The records may have been created by an observatory, institution,
+            individual scientist, or astronomer. They date from the invention
+            of photography in 1839 through the end of analogue photography in
+            the 1990s and 2000s.
+          </p>
+          <p>Examples include images or records of:</p>
+          <ul>
+            <li>the night sky, stars, galaxies, and other celestial objects;</li>
+            <li>the Sun and Moon;</li>
+            <li>eclipses and other astronomical phenomena; and</li>
+            <li>astronomical spectra.</li>
+          </ul>
+
+          <h3>What is outside the scope?</h3>
+			<p>Please do not include photographs of </p>
+            <ul>
+			   <li>people;</li>
+			   <li>telescopes or instruments;</li>
+			   <li>bservatories or observing sites; or </li>
+			   <li>other non-astronomical subjects.</li>
+			</ul> 
+			<p>
+			The census also excludes published reproductions of
+            astronomical imagery, such as photographic atlases and teaching
+			slides.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>Who can respond?</h2>
+        <p class="muted">
+          We would be grateful for information from anyone knowledgeable about
+          astronomical plate collections. Please feel free to forward the
+          questionnaire to relevant colleagues, including individual
+          astronomers and people at non-astronomical institutions that may hold
+          astronomical plates.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      International Glass Plates Group
+    </div>
+  </footer>
+</body>
+</html>
