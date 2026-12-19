@@ -17,19 +17,28 @@ authors:
     alias: IGPG
     email: internationalglassplatesgroup@gmail.com
     website: 'https://internationalglassplatesgroup@github.io'
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25402607
+    description: DOI of Zenodo Archive
+  - type: swh
+    value: 'swh:1:dir:6d3462db9e1b357678724147b264677f746d26f9'
+    description: SHI for archive
 repository-code: >-
   https://github.com/InternationalGlassPlatesGroup/InternationalGlassPlatesGroup.github.io
 url: 'https://internationalglassplatesgroup.github.io'
 repository: >-
   https://zenodo.org/communities/internationalglassplatesgroup/
 abstract: >-
-  Resources and community building for users of astronomical
-  photographic glass plates, including astronomers, Earth or
-  physical scientists, historians, archivists, librarians,
-  artists, and public. 
+  Website to provide resources for and promote community building 
+  among users of astronomical photographic glass plates, including 
+  astronomers, Earth or physical scientists, historians, archivists, 
+  librarians, artists, and public. 
 keywords:
   - observational astronomy
   - astrophotography
+  - photographic astrometry
+  - photographic photometry
 license: CC-BY-4.0
 version: V1.1.0
 date-released: '2026-12-18'
