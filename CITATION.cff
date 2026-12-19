@@ -1,0 +1,35 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
+cff-version: 1.2.0
+title: IGPG Website
+message: >-
+  If you use this software, please cite it using the
+  metadata from this file.
+type: software
+authors:
+  - given-names: Jennifer Lynn
+    family-names: Bartlett
+    email: jennifer@bartlettastro.com
+    affiliation: Center for Astrophysics | Harvard & Smithsonian
+    orcid: 'https://orcid.org/0000-0001-7394-4545'
+  - name: International Glass Plates Group
+    alias: IGPG
+    email: internationalglassplatesgroup@gmail.com
+    website: 'https://internationalglassplatesgroup@github.io'
+repository-code: >-
+  https://github.com/InternationalGlassPlatesGroup/InternationalGlassPlatesGroup.github.io
+url: 'https://internationalglassplatesgroup.github.io'
+repository: >-
+  https://zenodo.org/communities/internationalglassplatesgroup/
+abstract: >-
+  Resources and community building for users of astronomical
+  photographic glass plates, including astronomers, Earth or
+  physical scientists, historians, archivists, librarians,
+  artists, and public. 
+keywords:
+  - observational astronomy
+  - astrophotography
+license: CC-BY-4.0
+version: V1.1.0
+date-released: '2026-12-18'
